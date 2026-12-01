@@ -1,0 +1,41 @@
+brand_name: Mehudar                          # must match the TCR brand name exactly (brand BDPND1Q)
+legal_name: 7654472 CANADA INC.              # federal corporation 765447-2, BN 851031518
+dba: Mehudar
+address: "387 Rue Bernard Ouest, Montréal, QC H2V 4B7, Canada"
+email: ar@mehudar.ca
+phone: (514) 279-6351
+website: https://mehudar.ca
+brand_color: "#7A1F2B"
+perks:
+  - title: Special offers
+    text: Weekly specials and holiday orders
+  - title: Order updates
+    text: Order confirmations, pickup and delivery updates
+  - title: Customer service
+    text: Questions about your orders
+effective_date: 2026-12-01
+program_name:
+program_description: Mehudar sends text messages to customers who sign up, including order confirmations and pickup or delivery updates, customer service conversations about their orders, and promotional offers such as weekly specials and holiday ordering reminders.
+message_types:
+  - Order confirmations, order status, pickup and delivery updates
+  - Customer service conversations about your orders, such as questions about quantities or cuts
+  - Promotional offers, weekly specials and holiday ordering reminders
+opt_in_methods:
+  - "Texting JOIN to (514) 279-6351, as advertised on the sign in our store at 387 Rue Bernard Ouest, Montréal, QC"
+  - Texting us a question at (514) 279-6351, which starts a customer service conversation (you receive replies about your request only; marketing messages are sent only after you text JOIN)
+keyword: JOIN
+hosted_sms: true                             # client's own number: no /sms/ page; sign links Terms/Privacy directly
+sms_number: (514) 279-6351
+keyword_summary: special offers, order updates and customer service
+conversational: true
+frequency: Message frequency varies. Promotional messages up to 1 per day; order and service messages vary based on your orders and requests.
+age_gated: false
+min_age:
+data_collected:
+  - Your name and mobile phone number
+  - Your delivery address and order history
+  - Messages you send us by text
+data_uses:
+  - Confirm, prepare and deliver your orders
+  - Answer your questions
+  - Send the text messages you signed up for
